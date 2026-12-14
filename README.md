@@ -1,4 +1,4 @@
-# ARES — RFID Access Control & Proximity Monitoring
+# ARES — Advanced RFID-Enabled Security
 
 ARES is an Arduino Uno R3 prototype combining RFID card verification with ultrasonic proximity measurement. Access status is indicated by red/green LEDs, while a 16×2 parallel LCD displays the system state and distance.
 

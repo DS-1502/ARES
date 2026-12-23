@@ -7,7 +7,7 @@ ARES is an Arduino Uno R3 prototype combining RFID card verification with ultras
 | Standby — awaiting RFID scan | Authorised RFID scan |
 |---|---|
 | ![Red LED standby](images/idle-red.jpg) | ![Green LED authorised](images/access-approved-green.jpg) |
-| Red ON · Green OFF | Green ON · Red OFF |
+| Red OFF · Green ON | Green OFF · Red ON |
 
 ## Features
 
